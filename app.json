@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "SciSage",
+    "slug": "scisage",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0d1a10"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0d1a10"
+      },
+      "package": "com.scisage.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-document-picker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SciSage needs access to your photos to analyse your science drawings.",
+          "cameraPermission": "SciSage needs your camera to photograph your drawings."
+        }
+      ]
+    ],
+    "scheme": "scisage",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
